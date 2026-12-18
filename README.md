@@ -24,6 +24,7 @@
 
 ## News
 
+- 🎉 **Dec. 18, 2026: VGGT-Diff has been accepted to ICLR 2027!** 🎉
 - 🎉 **Oct. 15, 2026: Stronger full-resolution NVS checkpoint released!** Our new [480x832 scaling checkpoint](https://huggingface.co/chenkangjie1123/VGGT-Diff-NVS-480x832-100K-6K), trained with 100K half-resolution steps followed by 6K full-resolution steps, is now available on Hugging Face. 🎉
 - 🎉 **Oct. 5, 2026: Model weights released!** All three core checkpoints are now on [Hugging Face](https://huggingface.co/chenkangjie1123/models?search=VGGT-Diff). 🎉
 - **Sep. 29, 2026:** [arXiv paper](https://arxiv.org/abs/2609.33253) and pose-free inference released.
